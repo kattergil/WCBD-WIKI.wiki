@@ -5,7 +5,14 @@ This Wiki has document about **[[What I Learned]]**<sup id="a2">[2](#f2)</sup>, 
 <strike><i>The categories will be changed or added.</i></strike>
 
 ## What Do You Want To See?
-> About Me
+* Who Am I?
+
+| [[What I Learned]] | [[What I Made]]  | [[What Tools I Can Use]]  | [[What I Can Do]]| [[What I Want To Do]]|
+| ------------- |-------------| -----|-----|-----|
+|       | right-aligned | $1600 |$1600 |$1600 |
+| col 2 is      | centered      |   $12 |$12 |$12 |
+| zebra stripes | are neat      |    $1 |$1 |$1 |
+
 ---
 <b id="f1">[1](#a1)</b> [[Beomjun]] is my First name.<br>
 <b id="f2">[2](#a2)</b> This will be since wiki opened.<br>
