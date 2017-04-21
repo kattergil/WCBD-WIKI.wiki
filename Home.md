@@ -9,7 +9,7 @@ This Wiki has document about **[[What I Learned]]**<sup id="a2">[2](#f2)</sup>, 
 
 | [[What I Learned]] | [[What I Made]]  | [[What Tools I Can Use]]  | [[What I Can Do]]| [[What I Want To Do]]|
 | ------------- |-------------| -----|-----|-----|
-|       | (New POST) | (New POST) | (New POST) | (New POST) |
+| (New POST)| (New POST) | (New POST) | (New POST) | (New POST) |
 | (New POST)| (New POST) | (New POST) | (New POST) | (New POST) |
 | (New POST)| (New POST) | (New POST) | (New POST) | (New POST) |
 
